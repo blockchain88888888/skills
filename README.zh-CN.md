@@ -24,7 +24,7 @@
 
 [订阅新闻通讯](https://www.aihero.dev/s/skills-newsletter)
 
-## 安装（30 秒完成设置）
+## 安装（30 秒完成配置）
 
 插件会自动更新。[skills.sh](https://skills.sh/mattpocock/skills) 则会把可编辑的文件复制到你的项目中，由你手动更新。每个智能体只选一种方式，因为两种都装会让每个技能出现两次。
 
