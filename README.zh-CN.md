@@ -1,3 +1,5 @@
+[English](./README.md) | **简体中文**
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>
